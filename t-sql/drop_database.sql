@@ -1,2 +1,2 @@
 USE master;
-DROP DATABASE database_name;
+DROP DATABASE DatabaseName;
