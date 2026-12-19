@@ -9,6 +9,7 @@
 - Math.Pow(x^y)
 
 ## SQL Server & T-SQL
+- SQL Server installation
 - Create database
 - Drop database
 - Create table
@@ -18,6 +19,3 @@
 - Update data
 - Delete data
 - Select data
-
-## HTML, CSS & JavaScript
-- My web design fundamentals assignments 
